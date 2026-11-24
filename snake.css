@@ -1,0 +1,10 @@
+body {
+    background-image: url('techno\ gradient.jpg');
+    background-size: 513px 100vh;
+    animation: memdij 10s linear infinite;
+}
+
+@keyframes memdij{
+    from{background-position-x: 0px;}
+    to{background-position-x: 513px;}
+}
