@@ -13,10 +13,10 @@ async def main():
     # to make harder use round(uniform(min,max), decimal points )
     n1=randint(1,12)
     n2=randint(1,12)
-    look = n1*n2
+    look = n1+n2
     gyf = ""
     kind = False
-    hiii = f"{n1}*{n2}"
+    hiii = f"{n1}+{n2}"
     bouncer = fah.render(hiii, False, (35,56,67))
     mememe = 0
     streak = fah.render(str(mememe), False, (35,56,67))
@@ -66,8 +66,8 @@ async def main():
         #   youyouyou = 50
         n1=randint(1,12)
         n2=randint(1,12)
-        look = n1*n2
-        hiii = f"{n1}*{n2}"
+        look = n1+n2
+        hiii = f"{n1}+{n2}"
         bouncer = fah.render(hiii, False, (35,56,67))
         streak = fah.render(str(mememe), False, (35,56,67))
         darn = fah.render(str(youyouyou), False, (35,56,67))
