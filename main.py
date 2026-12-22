@@ -11,12 +11,12 @@ async def main():
     font.init()
     fah = font.Font(font.get_default_font(), 36)
     # to make harder use round(uniform(min,max), decimal points )
-    n1=randint(1,12)
-    n2=randint(1,12)
-    look = n1+n2
+    n1=randint(1,6)
+    n2=randint(1,6)
+    look = n1*n2
     gyf = ""
     kind = False
-    hiii = f"{n1}+{n2}"
+    hiii = f"{n1}*{n2}"
     bouncer = fah.render(hiii, False, (35,56,67))
     mememe = 0
     streak = fah.render(str(mememe), False, (35,56,67))
@@ -58,16 +58,16 @@ async def main():
             display.flip()
             time.delay(250)
             mememe = 0
-            youyouyou +=2
-        if gyf == "RaifE":
+            youyouyou +=1
+        if gyf == "Raife":
             youyouyou = 1
             mememe = 9999999
         #if youyouyou <= 0:
         #   youyouyou = 50
-        n1=randint(1,12)
-        n2=randint(1,12)
-        look = n1+n2
-        hiii = f"{n1}+{n2}"
+        n1=randint(1,6)
+        n2=randint(1,6)
+        look = n1*n2
+        hiii = f"{n1}*{n2}"
         bouncer = fah.render(hiii, False, (35,56,67))
         streak = fah.render(str(mememe), False, (35,56,67))
         darn = fah.render(str(youyouyou), False, (35,56,67))
